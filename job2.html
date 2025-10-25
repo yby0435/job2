@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yby0435-job2</title>
+    <!-- 题目5：设置2分钟后跳转到山东师范大学首页 -->
+    <meta http-equiv="refresh" content="120;url=https://www.sdnu.edu.cn">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        section {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #3498db;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+        }
+        
+        /* 题目1样式 */
+        .company-list h1, .company-list h2, .company-list h3, 
+        .company-list h4, .company-list h5, .company-list h6 {
+            margin: 15px 0;
+            padding: 10px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .company-list h1 {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        .company-list h2 {
+            background-color: #2ecc71;
+            color: white;
+        }
+        
+        .company-list h3 {
+            background-color: #e74c3c;
+            color: white;
+        }
+        
+        .company-list h4 {
+            background-color: #9b59b6;
+            color: white;
+        }
+        
+        .company-list h5 {
+            background-color: #f39c12;
+            color: white;
+        }
+        
+        .company-list h6 {
+            background-color: #1abc9c;
+            color: white;
+        }
+        
+        /* 题目2样式 */
+        .poem-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        
+        .poem {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f8f9fa;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .poem-title {
+            font-size: 6px;
+            color: #81D8D0;
+            font-family: "仿宋", "FangSong", serif;
+            margin-bottom: 10px;
+        }
+        
+        .poem-author {
+            font-size: 5px;
+            color: #EC8136;
+            font-family: "隶书", "LiSu", serif;
+            margin-bottom: 15px;
+        }
+        
+        .poem-content {
+            font-size: 5px;
+            color: #AE2423;
+            font-family: "楷体", "KaiTi", serif;
+            line-height: 1.8;
+        }
+        
+        /* 题目3样式 */
+        .food-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        
+        .food-category {
+            flex: 1;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .food-category h3 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .food-category ul {
+            padding-left: 20px;
+        }
+        
+        .fruits ul {
+            list-style-type: square;
+        }
+        
+        .vegetables ul {
+            list-style-type: disc;
+        }
+        
+        .meat ul {
+            list-style-type: circle;
+        }
+        
+        /* 题目4样式 */
+        .car-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        
+        .car-category {
+            flex: 1;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .car-category h3 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .european-america ol {
+            list-style-type: decimal;
+        }
+        
+        .japan-korea ol {
+            list-style-type: upper-alpha;
+        }
+        
+        .domestic ol {
+            list-style-type: upper-roman;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .poem-container, .food-container, .car-container {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>yby0435-job2</h1>
+        
+        <!-- 题目1：六级标题展示企业信息 -->
+        <section class="company-list">
+            <h2>题目1：全球顶级企业排行榜</h2>
+            <h1>沃尔玛 (Walmart) 美国6120亿美元行业零售</h1>
+            <h2>亚马逊 (Amazon) 美国5210亿美元行业电商与科技</h2>
+            <h3>国家电网 (State Grid)中国4870亿美元行业公用事业</h3>
+            <h4>沙特阿美 (Saudi Aramco)沙特阿拉伯 4030亿美元行业石油能源</h4>
+            <h5>中国石化 (Sinopec)中国4010亿美元 行业石化能源</h5>
+            <h6>中国石油 (CNPC) 中国3950亿美元行业石化能源</h6>
+        </section>
+        
+        <p></p>
+        
+        <!-- 题目2：山东诗人诗词 -->
+        <section class="poems">
+            <h2>题目2：山东诗人诗词</h2>
+            <div class="poem-container">
+                <div class="poem">
+                    <div class="poem-title">《望岳》</div>
+                    <div class="poem-author">杜甫</div>
+                    <div class="poem-content">
+                        岱宗夫如何？齐鲁青未了。<br>
+                        造化钟神秀，阴阳割昏晓。<br>
+                        荡胸生曾云，决眦入归鸟。<br>
+                        会当凌绝顶，一览众山小。
+                    </div>
+                </div>
+                
+                <div class="poem">
+                    <div class="poem-title">《登鹳雀楼》</div>
+                    <div class="poem-author">王之涣</div>
+                    <div class="poem-content">
+                        白日依山尽，黄河入海流。<br>
+                        欲穷千里目，更上一层楼。
+                    </div>
+                </div>
+                
+                <div class="poem">
+                    <div class="poem-title">《月下独酌》</div>
+                    <div class="poem-author">李白</div>
+                    <div class="poem-content">
+                        花间一壶酒，独酌无相亲。<br>
+                        举杯邀明月，对影成三人。<br>
+                        月既不解饮，影徒随我身。<br>
+                        暂伴月将影，行乐须及春。<br>
+                        我歌月徘徊，我舞影零乱。<br>
+                        醒时同交欢，醉后各分散。<br>
+                        永结无情游，相期邈云汉。
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <p></p>
+        
+        <!-- 题目3：秋天丰收的食物 -->
+        <section class="foods">
+            <h2>题目3：秋天丰收的食物</h2>
+            <div class="food-container">
+                <div class="food-category fruits">
+                    <h3>水果 (square标记)</h3>
+                    <ul>
+                        <li>苹果</li>
+                        <li>梨</li>
+                        <li>葡萄</li>
+                        <li>柿子</li>
+                        <li>石榴</li>
+                        <li>柚子</li>
+                        <li>猕猴桃</li>
+                        <li>山楂</li>
+                    </ul>
+                </div>
+                
+                <div class="food-category vegetables">
+                    <h3>蔬菜 (disc标记)</h3>
+                    <ul>
+                        <li>南瓜</li>
+                        <li>红薯</li>
+                        <li>胡萝卜</li>
+                        <li>白菜</li>
+                        <li>萝卜</li>
+                        <li>莲藕</li>
+                        <li>山药</li>
+                        <li>菠菜</li>
+                    </ul>
+                </div>
+                
+                <div class="food-category meat">
+                    <h3>荤类食物 (circle标记)</h3>
+                    <ul>
+                        <li>大闸蟹</li>
+                        <li>羊肉</li>
+                        <li>牛肉</li>
+                        <li>鸡肉</li>
+                        <li>鸭肉</li>
+                        <li>鱼肉</li>
+                        <li>猪肉</li>
+                        <li>虾</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <p></p>
+        
+        <!-- 题目4：汽车品牌列表 -->
+        <section class="cars">
+            <h2>题目4：汽车品牌价格从高到低排列</h2>
+            <div class="car-container">
+                <div class="car-category european-america">
+                    <h3>欧美系汽车 (数字标记)</h3>
+                    <ol>
+                        <li>劳斯莱斯</li>
+                        <li>宾利</li>
+                        <li>法拉利</li>
+                        <li>兰博基尼</li>
+                        <li>保时捷</li>
+                        <li>奔驰</li>
+                        <li>宝马</li>
+                        <li>奥迪</li>
+                    </ol>
+                </div>
+                
+                <div class="car-category japan-korea">
+                    <h3>日韩系汽车 (大写字母标记)</h3>
+                    <ol>
+                        <li>雷克萨斯</li>
+                        <li>讴歌</li>
+                        <li>英菲尼迪</li>
+                        <li>丰田</li>
+                        <li>本田</li>
+                        <li>日产</li>
+                        <li>现代</li>
+                        <li>起亚</li>
+                    </ol>
+                </div>
+                
+                <div class="car-category domestic">
+                    <h3>国产汽车 (大写罗马字母标记)</h3>
+                    <ol>
+                        <li>红旗</li>
+                        <li>蔚来</li>
+                        <li>理想</li>
+                        <li>小鹏</li>
+                        <li>比亚迪</li>
+                        <li>吉利</li>
+                        <li>长城</li>
+                        <li>长安</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>注意：本页面将在2分钟后自动跳转到山东师范大学首页</p>
+            <p>数据来源: 网络搜集 | 设计: 响应式布局</p>
+        </footer>
+    </div>
+</body>
+</html>
